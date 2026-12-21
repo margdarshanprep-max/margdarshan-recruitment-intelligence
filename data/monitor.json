@@ -1,9 +1,9 @@
 {
   "BARC": {
-    "checked_at": "2026-12-21T16:40:11.741635+00:00",
+    "checked_at": "2026-12-21T17:48:31.003927+00:00",
     "source": "https://barc.gov.in/careers/recruitment.html",
     "digest": "3c7844a8f8ff067f2f11b152be6519b5ba41d97ac71819da23da29ef20def794",
-    "changed": true,
+    "changed": false,
     "candidates": [
       {
         "id": "a0d130fcfb3c210dfe07",
@@ -28,60 +28,35 @@
   },
   "NPCIL": {
     "source": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
-    "checked_at": "2026-12-21T16:40:13.982319+00:00",
+    "checked_at": "2026-12-21T17:48:33.285211+00:00",
     "status": "Fetch failed",
     "error": "HTTP Error 404: Not Found"
   },
   "IOCL": {
     "source": "https://iocl.com/latest-job-opening",
-    "checked_at": "2026-12-21T16:40:15.854753+00:00",
+    "checked_at": "2026-12-21T17:48:35.102452+00:00",
     "status": "Fetch failed",
     "error": "HTTP Error 307: Temporary Redirect"
   },
   "BHEL": {
-    "checked_at": "2026-12-21T16:40:16.869852+00:00",
-    "source": "https://careers.bhel.in/",
-    "digest": "7b89e823dd32ae18acd09d3d345af760b35de30b455f092ca9ba16cf45cab692",
+    "checked_at": "2026-12-21T17:48:35.949880+00:00",
+    "source": "https://www.bhel.com/recruitment",
+    "digest": "e8531a29e3c4b24d20575398c89cc48a084c24b5c011f4d6424d03f6977c0798",
     "changed": true,
     "candidates": [
       {
-        "id": "13b62a0f41afbc8baaae",
-        "title": "Hindi",
-        "url": "https://www.bhel.com/hi/recruitment",
+        "id": "df0ad696ddd50a6cb0f6",
+        "title": "Notice Board",
+        "url": "https://www.bhel.com/notice-board",
         "status": "Needs review"
       },
       {
-        "id": "fa6bfa201540af116357",
-        "title": "Un-audited Quarterly Results",
-        "url": "https://www.bhel.com/un-audited-quarterly-results",
-        "status": "Needs review"
-      },
-      {
-        "id": "c9ff6b624cc0ed511320",
-        "title": "Audited Results",
-        "url": "https://www.bhel.com/audited-results",
-        "status": "Needs review"
-      },
-      {
-        "id": "77a1fb9c29b52634d581",
-        "title": "Corrigendum",
-        "url": "https://tenders.bhel.com/corrigendum-",
-        "status": "Needs review"
-      },
-      {
-        "id": "6d413f4e66d653c2b812",
-        "title": "BHEL CDA Rules",
-        "url": "https://bhel.com/sites/default/files/CDA%20Rules_0.pdf",
-        "status": "Needs review"
-      },
-      {
-        "id": "cc8b425337e1966b171d",
-        "title": "Tender Notification",
-        "url": "https://tenders.bhel.com/tenders",
+        "id": "e2fcc8e714f8b5c376cb",
+        "title": "Notice and Announcement",
+        "url": "https://www.bhel.com/notice-announcement",
         "status": "Needs review"
       }
     ],
-    "status": "Fetch failed",
-    "error": "HTTP Error 403: Forbidden"
+    "status": "OK"
   }
 }
