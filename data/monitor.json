@@ -1,0 +1,224 @@
+{
+  "BARC": {
+    "checked_at": "2026-12-21T16:23:23.125916+00:00",
+    "source": "https://barc.gov.in/careers/recruitment.html",
+    "digest": "79be937cdf3ccf5e2f10218ad01d241a635f764a3dbdf6dc2d99f0b7bdd83889",
+    "changed": true,
+    "candidates": [
+      {
+        "id": "04950516523b6ef6d50b",
+        "title": "Skip to main content",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "28c1bc97cccefd44a794",
+        "title": "A+",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "5dd86c18ca7cfe170a75",
+        "title": "A",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "24d6125386c540127f40",
+        "title": "A-",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "cf4b1b4b3515533b249b",
+        "title": "About BARC",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "0660cc8c3bcb4ecd1914",
+        "title": "Research & Development",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "602018dcf90993891c11",
+        "title": "Research Projects",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "f868c11380b89bb44372",
+        "title": "Career Opportunities",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "0a80cf97fdf4b2b125a7",
+        "title": "Recruitment",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "a9ae94b8e9cbc72d29ff",
+        "title": "New Vacancies",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "b33f908cc7c6a216f6e0",
+        "title": "Interviews & Results",
+        "url": "https://barc.gov.in/careers/result.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "3829fdb9b077fa3134a7",
+        "title": "Opportunities",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "f2b114ca3ffde1f73281",
+        "title": "Right to Information",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "42984e10adae86219ecc",
+        "title": "Central Information Commission",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "8e11b67a4fb0a276f1a9",
+        "title": "Publications",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "86a9ed590f599def6aac",
+        "title": "BARC Newsletter",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "8197b6b65d8392f81ad8",
+        "title": "Hindi Magazine - Parmanu Vigyan",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "bb0ba952be15c6199814",
+        "title": "Rajbhasha News Special",
+        "url": "https://barc.gov.in/hindi/publications/rns2025.pdf",
+        "status": "Needs review"
+      },
+      {
+        "id": "29071d62148b0e31f4d8",
+        "title": "DAE Technology Bulletin",
+        "url": "https://barc.gov.in/publications/bulletin-final-compact.pdf",
+        "status": "Needs review"
+      },
+      {
+        "id": "8c12b6be0fed29d0498f",
+        "title": "Public Awareness",
+        "url": "https://barc.gov.in/careers/recruitment.html",
+        "status": "Needs review"
+      },
+      {
+        "id": "8f62463f59edbfd97cbe",
+        "title": "Vacancies & Results Updated",
+        "url": "https://barc.gov.in/careers",
+        "status": "Needs review"
+      }
+    ],
+    "status": "OK"
+  },
+  "NPCIL": {
+    "source": "https://www.npcil.nic.in/Content/289_1_opportunities.aspx",
+    "checked_at": "2026-12-21T16:23:25.182572+00:00",
+    "status": "Fetch failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "IOCL": {
+    "source": "https://www.iocl.com/latest-job-opening",
+    "checked_at": "2026-12-21T16:23:27.025533+00:00",
+    "status": "Fetch failed",
+    "error": "HTTP Error 307: Temporary Redirect"
+  },
+  "BHEL": {
+    "checked_at": "2026-12-21T16:23:27.924872+00:00",
+    "source": "https://www.bhel.com/recruitment",
+    "digest": "852db4c06af4f1673969ad423c3570acf05e7b23f9e4e22ddf40fcacc04346ed",
+    "changed": true,
+    "candidates": [
+      {
+        "id": "1cfc01ef68860f5d062a",
+        "title": "Skip to Main Content",
+        "url": "https://www.bhel.com/recruitment",
+        "status": "Needs review"
+      },
+      {
+        "id": "b996228e24bba1fb4adb",
+        "title": "English",
+        "url": "https://www.bhel.com/recruitment",
+        "status": "Needs review"
+      },
+      {
+        "id": "67bb427a19b5d95285a9",
+        "title": "Hindi",
+        "url": "https://www.bhel.com/hi/recruitment",
+        "status": "Needs review"
+      },
+      {
+        "id": "cf69059ca3f03d939219",
+        "title": "Our Offerings",
+        "url": "https://www.bhel.com/recruitment",
+        "status": "Needs review"
+      },
+      {
+        "id": "559c6ab41bee954aa199",
+        "title": "Un-audited Quarterly Results",
+        "url": "https://www.bhel.com/un-audited-quarterly-results",
+        "status": "Needs review"
+      },
+      {
+        "id": "f0b6d86a8eec37bfce3a",
+        "title": "Audited Results",
+        "url": "https://www.bhel.com/audited-results",
+        "status": "Needs review"
+      },
+      {
+        "id": "683e7cf29436dd1f9041",
+        "title": "Suppliers",
+        "url": "https://www.bhel.com/recruitment",
+        "status": "Needs review"
+      },
+      {
+        "id": "11728a16d474815801fd",
+        "title": "Corrigendum",
+        "url": "https://tenders.bhel.com/corrigendum-",
+        "status": "Needs review"
+      },
+      {
+        "id": "ea5dc9d7b8d655a193a5",
+        "title": "Recruitment",
+        "url": "https://www.bhel.com/recruitment",
+        "status": "Needs review"
+      },
+      {
+        "id": "105e665bba746aab4b9e",
+        "title": "BHEL CDA Rules",
+        "url": "https://bhel.com/sites/default/files/CDA%20Rules_0.pdf",
+        "status": "Needs review"
+      },
+      {
+        "id": "bc4aaa497c553c9fbd14",
+        "title": "Corrigendum Notification",
+        "url": "https://tenders.bhel.com/corrigendum-",
+        "status": "Needs review"
+      }
+    ],
+    "status": "OK"
+  }
+}
