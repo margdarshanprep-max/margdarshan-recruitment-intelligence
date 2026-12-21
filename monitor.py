@@ -1,4 +1,3 @@
-
 """MORI V1.1 - Official Recruitment Source Monitor."""
 
 import json
@@ -40,81 +39,43 @@ class Links(HTMLParser):
 
 
 def candidates(html, base):
-
     p = Links()
     p.feed(html)
     out = {}
-
     keywords = re.compile(
-        r"recruit|vacanc|advertisement|"
-        r"result|admit.card|interview|"
-        r"shortlist|apply|corrigendum|"
-        r"notification|apprentice|trainee|"
-        r"selection|examination|answer.key|"
-        r"cut.off|scientific.officer|"
-        r"executive.trainee|OCES|DGFS",
-        re.I
-    )
-
-    ignored = re.compile(
-        r"^(skip to main content|home|"
-        r"about.*|contact.*|privacy.*|"
-        r"sitemap|login|logout|a[+-]?|"
-        r"back|careers|recruitment)$",
-        re.I
-    )
-
+        r"\b(?:recruit\w*|vacanc\w*|advertisement\w*|"
+        r"results?|admit[\s_-]*card|interview\w*|shortlist\w*|"
+        r"apply|corrigendum|notification\w*|apprentice\w*|"
+        r"trainee\w*|selection|examination|answer[\s_-]*key|"
+        r"cut[\s_-]*off|scientific[\s_-]*officer|OCES|DGFS|notice)\b", re.I)
+    excluded = re.compile(
+        r"\b(?:tenders?|procurement|quarterly|audited|financial|"
+        r"investors?|bulletin|rajbhasha|CDA rules|privacy|"
+        r"annual report|act, rules|reprocessing)\b", re.I)
+    ignored = {"home", "hindi", "english", "careers", "recruitment",
+               "skip to main content", "login", "logout", "back", "a+", "a-"}
     for href, title in p.links:
-
         title = " ".join(title.split())
-
-        if not href or not title:
+        if not href or not title or title.lower() in ignored:
             continue
-
-        if ignored.fullmatch(title):
+        if href.lower().startswith(("#", "javascript:", "mailto:", "tel:")):
             continue
-
-        if href.lower().startswith(
-            ("#", "javascript:", "mailto:", "tel:")
-        ):
-            continue
-
-        url = urllib.parse.urljoin(
-            base, href
-        ).split("#")[0]
-
+        url = urllib.parse.urljoin(base, href).split("#")[0]
         parsed = urllib.parse.urlsplit(url)
-
-        if parsed.scheme != "https":
+        if parsed.scheme != "https" or not parsed.hostname:
             continue
-
         if url.rstrip("/") == base.split("#")[0].rstrip("/"):
             continue
-
-        filename = urllib.parse.unquote(
-            parsed.path.rsplit("/", 1)[-1]
-        )
-
-        is_pdf = parsed.path.lower().endswith(".pdf")
-
-        if not (
-            keywords.search(title)
-            or keywords.search(filename)
-            or is_pdf
-        ):
+        path = urllib.parse.unquote(parsed.path)
+        if excluded.search(title + " " + path.replace("-", " ") + " " + parsed.hostname):
             continue
-
-        key = hashlib.sha256(
-            url.encode()
-        ).hexdigest()[:20]
-
-        out[key] = {
-            "id": key,
-            "title": title,
-            "url": url,
-            "status": "Needs review"
-        }
-
+        if re.search(r"/(?:about|publications|randd|tenders?|investors?|finance)(?:/|$)", path, re.I):
+            continue
+        filename = path.rsplit("/", 1)[-1]
+        if not (keywords.search(title) or keywords.search(filename)):
+            continue
+        key = hashlib.sha256(url.encode()).hexdigest()[:20]
+        out[key] = {"id": key, "title": title, "url": url, "status": "Needs review"}
     return list(out.values())
 
 
