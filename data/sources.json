@@ -1,1 +1,6 @@
-{"BARC":"https://barc.gov.in/careers/recruitment.html","NPCIL":"https://www.npcil.nic.in/Content/289_1_opportunities.aspx","IOCL":"https://www.iocl.com/latest-job-opening","BHEL":"https://www.bhel.com/recruitment"}
+{
+  "BARC": "https://barc.gov.in/careers/recruitment.html",
+  "NPCIL": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
+  "IOCL": "https://iocl.com/latest-job-opening",
+  "BHEL": "https://careers.bhel.in/"
+}
