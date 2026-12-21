@@ -1,22 +1,10 @@
 {
   "BARC": {
-    "checked_at": "2026-12-21T16:34:43.694687+00:00",
+    "checked_at": "2026-12-21T16:40:11.741635+00:00",
     "source": "https://barc.gov.in/careers/recruitment.html",
-    "digest": "b59ab8b8a274471b39bff9c0016bd1f60f8f2175253e6668a573a81e95223ee8",
+    "digest": "3c7844a8f8ff067f2f11b152be6519b5ba41d97ac71819da23da29ef20def794",
     "changed": true,
     "candidates": [
-      {
-        "id": "62e44349bd514b1aae62",
-        "title": "Act, Rules and Notifications",
-        "url": "https://barc.gov.in/about/act.html",
-        "status": "Needs review"
-      },
-      {
-        "id": "50f387b6c3220911d7c6",
-        "title": "Reprocessing & Waste Management",
-        "url": "https://barc.gov.in/randd/rwm.html",
-        "status": "Needs review"
-      },
       {
         "id": "a0d130fcfb3c210dfe07",
         "title": "Interviews & Results",
@@ -24,41 +12,35 @@
         "status": "Needs review"
       },
       {
-        "id": "b7fdfd7737b719dc62ab",
-        "title": "Rajbhasha News Special",
-        "url": "https://barc.gov.in/hindi/publications/rns2025.pdf",
-        "status": "Needs review"
-      },
-      {
-        "id": "77807f6fa24edb70f6b7",
-        "title": "DAE Technology Bulletin",
-        "url": "https://barc.gov.in/publications/bulletin-final-compact.pdf",
-        "status": "Needs review"
-      },
-      {
         "id": "9153256822501ee96a72",
         "title": "Vacancies & Results Updated",
         "url": "https://barc.gov.in/careers",
+        "status": "Needs review"
+      },
+      {
+        "id": "c5f1b2ea200c3a125a60",
+        "title": "Staff Notice",
+        "url": "https://barc.gov.in/notice",
         "status": "Needs review"
       }
     ],
     "status": "OK"
   },
   "NPCIL": {
-    "source": "https://www.npcil.nic.in/Content/289_1_opportunities.aspx",
-    "checked_at": "2026-12-21T16:34:46.203316+00:00",
+    "source": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
+    "checked_at": "2026-12-21T16:40:13.982319+00:00",
     "status": "Fetch failed",
     "error": "HTTP Error 404: Not Found"
   },
   "IOCL": {
-    "source": "https://www.iocl.com/latest-job-opening",
-    "checked_at": "2026-12-21T16:34:48.092196+00:00",
+    "source": "https://iocl.com/latest-job-opening",
+    "checked_at": "2026-12-21T16:40:15.854753+00:00",
     "status": "Fetch failed",
     "error": "HTTP Error 307: Temporary Redirect"
   },
   "BHEL": {
-    "checked_at": "2026-12-21T16:34:48.913846+00:00",
-    "source": "https://www.bhel.com/recruitment",
+    "checked_at": "2026-12-21T16:40:16.869852+00:00",
+    "source": "https://careers.bhel.in/",
     "digest": "7b89e823dd32ae18acd09d3d345af760b35de30b455f092ca9ba16cf45cab692",
     "changed": true,
     "candidates": [
@@ -99,6 +81,7 @@
         "status": "Needs review"
       }
     ],
-    "status": "OK"
+    "status": "Fetch failed",
+    "error": "HTTP Error 403: Forbidden"
   }
 }
