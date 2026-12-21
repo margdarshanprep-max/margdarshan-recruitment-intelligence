@@ -1,0 +1,34 @@
+name: Official source monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency: source-monitor
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run automated tests
+        run: python -m unittest discover -s tests
+
+      - name: Monitor official recruitment sources
+        run: python monitor.py
+
+      - name: Save recruitment monitoring updates
+        run: |
+          git config user.name 'MORI monitor'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/monitor.json
+          git diff --cached --quiet || (git commit -m 'Update source monitoring status' && git push)
