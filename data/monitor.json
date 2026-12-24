@@ -1,6 +1,6 @@
 {
   "BARC": {
-    "checked_at": "2026-12-24T15:53:50.182611+00:00",
+    "checked_at": "2026-12-24T16:53:27.045220+00:00",
     "source": "https://barc.gov.in/careers/recruitment.html",
     "digest": "3c7844a8f8ff067f2f11b152be6519b5ba41d97ac71819da23da29ef20def794",
     "changed": false,
@@ -28,18 +28,18 @@
   },
   "NPCIL": {
     "source": "https://www.npcil.nic.in/content/289_1_Opportunities.aspx",
-    "checked_at": "2026-12-24T15:53:52.345969+00:00",
+    "checked_at": "2026-12-24T16:53:29.278657+00:00",
     "status": "Fetch failed",
     "error": "HTTP Error 404: Not Found"
   },
   "IOCL": {
     "source": "https://iocl.com/latest-job-opening",
-    "checked_at": "2026-12-24T15:53:54.159359+00:00",
+    "checked_at": "2026-12-24T16:53:31.078803+00:00",
     "status": "Fetch failed",
     "error": "HTTP Error 307: Temporary Redirect"
   },
   "BHEL": {
-    "checked_at": "2026-12-24T15:53:55.009358+00:00",
+    "checked_at": "2026-12-24T16:53:31.870425+00:00",
     "source": "https://www.bhel.com/recruitment",
     "digest": "e8531a29e3c4b24d20575398c89cc48a084c24b5c011f4d6424d03f6977c0798",
     "changed": false,
